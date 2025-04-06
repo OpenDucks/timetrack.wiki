@@ -76,3 +76,6 @@ The card will then be assigned to entered user. You can verify this by clicking 
 
 - Do you have the python3 Version from the Windows Store installed? If so, please either remove it or install the `pyscard` package there too.
 - Check the used version in CLI - if it differs from the installation process either align or install the `pyscard` package too.
+
+### Q: I can't remove a assigned card from a user. Can I overwrite it then?
+**A:** Yes, you can overwrite an already assigned card. This does not remove the previous entry but allows the other user to login instead.
