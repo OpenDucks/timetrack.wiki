@@ -69,7 +69,7 @@ The card will then be assigned to entered user. You can verify this by clicking 
 **A:** You first have to access the plugin once for API routes to register and setting permissions.
 
 ### Q: When writing to an NFC tag the "All cards" section does not update on reload?
-**A:** Please make sure the webserver is able to read and write to the file, therefore please check the file permissions.
+**A:** Please make sure the webserver is able to read and write to the `map.json` file, therefore please check the file permissions.
 
 ### Q: No matter what the helper scripts always return errors?
 **A:** This most likely occurs on Windows operating systems. Please test the following:
